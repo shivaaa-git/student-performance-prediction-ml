@@ -340,7 +340,7 @@ This project is for educational purposes.
 
 ## 👤 Author
 
-Built by **Shiva** ([shiva12140](https://github.com/shiva12140)) — complete end-to-end ML engineering workflow.
+Built by **Shiva** ([shivaaa-git](https://github.com/shivaaa-git)) — complete end-to-end ML engineering workflow.
 
 ---
 
