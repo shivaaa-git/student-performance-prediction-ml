@@ -2,11 +2,11 @@
 
 A complete end-to-end machine learning project that predicts student academic performance based on various academic, lifestyle, and demographic factors.
 
-## 📋 Problem Statement
+## Problem Statement
 
 Predicting student academic performance is crucial for educational institutions to identify at-risk students early and provide targeted interventions. This project builds a classification model that predicts student performance categories (Excellent, Good, Average, Below Average, Poor) based on features such as study hours, attendance, previous grades, sleep patterns, and demographic information.
 
-## 🎯 Project Goals
+## Project Goals
 
 - Build a robust ML pipeline for student performance prediction
 - Compare multiple classification algorithms
@@ -14,7 +14,7 @@ Predicting student academic performance is crucial for educational institutions 
 - Deploy an interactive web application for predictions
 - Follow best practices in ML engineering
 
-## 📊 ML Workflow
+## ML Workflow
 
 ```
 ┌─────────────────┐
@@ -75,7 +75,7 @@ Predicting student academic performance is crucial for educational institutions 
 └─────────────────┘
 ```
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Python 3.8+**
 - **Data Processing**: pandas, numpy
@@ -84,7 +84,7 @@ Predicting student academic performance is crucial for educational institutions 
 - **Web Framework**: Streamlit
 - **Model Persistence**: joblib
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 student-performance-prediction-ml/
@@ -116,7 +116,7 @@ student-performance-prediction-ml/
 └── README.md                  # Project documentation
 ```
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -201,7 +201,7 @@ streamlit run app.py
 
 The app will open in your default web browser (typically at `http://localhost:8501`).
 
-## 📱 Using the Streamlit App
+## Using the Streamlit App
 
 1. **Input Student Information:**
    - Use the sidebar to enter student details:
@@ -209,7 +209,7 @@ The app will open in your default web browser (typically at `http://localhost:85
      - Personal information (gender, parent education, internet access, study method, transportation)
 
 2. **Make Prediction:**
-   - Click the "🔮 Predict Performance" button
+   - Click the "Predict Performance" button
    - View the predicted performance category
    - See prediction probabilities for all categories
    - Review feature importance and insights
@@ -220,7 +220,7 @@ The app will open in your default web browser (typically at `http://localhost:85
    - Provides insights based on input values
    - Displays top contributing factors (for tree-based models)
 
-## 📈 Model Performance
+## Model Performance
 
 The project trains and compares three models:
 
@@ -237,7 +237,7 @@ The project trains and compares three models:
 
 The best model is selected based on F1-score and saved for deployment.
 
-## 🔧 Feature Engineering
+## Feature Engineering
 
 The project creates three derived features:
 
@@ -253,7 +253,7 @@ The project creates three derived features:
    - Leverages historical performance data
    - Identifies students with positive academic trajectory
 
-## 📊 Dataset Information
+## Dataset Information
 
 The synthetic dataset includes:
 
@@ -275,19 +275,19 @@ The synthetic dataset includes:
 **Target Variable:**
 - `performance_category`: Excellent, Good, Average, Below Average, Poor
 
-## 🎓 Key Features
+## Key Features
 
-- ✅ Complete ML pipeline from data loading to deployment
-- ✅ Multiple model comparison with cross-validation
-- ✅ Hyperparameter tuning with GridSearchCV
-- ✅ Feature engineering with meaningful derived features
-- ✅ Interactive web application with Streamlit
-- ✅ Model persistence and loading
-- ✅ Comprehensive EDA notebook
-- ✅ Clean, modular code structure
-- ✅ Well-documented code with docstrings
+- Complete ML pipeline from data loading to deployment
+- Multiple model comparison with cross-validation
+- Hyperparameter tuning with GridSearchCV
+- Feature engineering with meaningful derived features
+- Interactive web application with Streamlit
+- Model persistence and loading
+- Comprehensive EDA notebook
+- Clean, modular code structure
+- Well-documented code with docstrings
 
-## 🔍 Sample Screenshots Description
+## Application Screens
 
 ### Streamlit App Interface:
 - **Left Panel**: Input form with sliders and dropdowns for all student features
@@ -307,7 +307,7 @@ The synthetic dataset includes:
 - Best model selection
 - Model saving confirmation
 
-## 🐛 Troubleshooting
+## Troubleshooting
 
 **Issue: ModuleNotFoundError**
 - Solution: Ensure you're in the project root directory and all dependencies are installed
@@ -318,14 +318,14 @@ The synthetic dataset includes:
 **Issue: Dataset not found**
 - Solution: Run `python src/create_dataset.py` to generate the dataset
 
-## 📝 Notes
+## Notes
 
 - The dataset is synthetic and generated for demonstration purposes
 - Model performance may vary slightly due to random seeds
 - The project is optimized for systems with 8GB RAM
 - No GPU is required - all models run on CPU
 
-## 🔮 Future Enhancements
+## Future Enhancements
 
 - Real-world dataset integration
 - Additional feature engineering
@@ -334,15 +334,12 @@ The synthetic dataset includes:
 - API deployment
 - Database integration for predictions
 
-## 📄 License
+## License
 
 This project is for educational purposes.
 
-## 👤 Author
+## Author
 
-Built by **Shiva** ([shivaaa-git](https://github.com/shivaaa-git)) — complete end-to-end ML engineering workflow.
+Built by [Shiva Kumar](https://github.com/shivaaa-git).
 
----
-
-**Happy Learning! 🎓**
 

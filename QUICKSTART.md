@@ -79,5 +79,4 @@ student-performance-prediction-ml/
 └── ... (other files)
 ```
 
-Happy predicting! 🎓
 
