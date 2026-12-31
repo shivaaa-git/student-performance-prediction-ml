@@ -56,9 +56,8 @@ class DataPreprocessor:
             le = self.label_encoders[col]
             known = set(le.classes_)
             fallback = le.classes_[0]
-            series = df[col].fillna(fallback).astype(str).apply(
-                lambda val: val if val in known else fallback
-            )
+            series = df[col].fillna(fallback).astype(str)
+            series = series.where(series.isin(known), fallback)
             out[f"{col}_encoded"] = le.transform(series)
 
         return out

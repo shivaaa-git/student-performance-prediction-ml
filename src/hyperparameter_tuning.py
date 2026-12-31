@@ -1,6 +1,5 @@
 """Hyperparameter tuning script using GridSearchCV."""
 from __future__ import annotations
-import sys
 from pathlib import Path
 import joblib
 from sklearn.ensemble import RandomForestClassifier
@@ -8,14 +7,19 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import accuracy_score
 from sklearn.model_selection import GridSearchCV, train_test_split
 
-SRC_DIR = Path(__file__).parent
-ROOT_DIR = SRC_DIR.parent
-sys.path.insert(0, str(SRC_DIR))
+try:
+    from .data_loader import load_data
+    from .feature_engineering import create_derived_features
+    from .preprocessing import DataPreprocessor
+    from .train_models import CATEGORICAL_COLS, NUMERICAL_COLS
+except ImportError:
+    from data_loader import load_data
+    from feature_engineering import create_derived_features
+    from preprocessing import DataPreprocessor
+    from train_models import CATEGORICAL_COLS, NUMERICAL_COLS
 
-from data_loader import load_data
-from feature_engineering import create_derived_features
-from preprocessing import DataPreprocessor
-from train_models import CATEGORICAL_COLS, NUMERICAL_COLS
+SRC_DIR = Path(__file__).resolve().parent
+ROOT_DIR = SRC_DIR.parent
 
 
 def tune_best_model(

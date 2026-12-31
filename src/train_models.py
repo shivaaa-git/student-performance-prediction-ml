@@ -1,6 +1,5 @@
 """Model training and comparison pipeline for Student Performance Prediction."""
 from __future__ import annotations
-import sys
 from pathlib import Path
 import joblib
 from sklearn.ensemble import GradientBoostingClassifier, RandomForestClassifier
@@ -8,13 +7,17 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import accuracy_score, classification_report, f1_score
 from sklearn.model_selection import cross_val_score, train_test_split
 
-SRC_DIR = Path(__file__).parent
-ROOT_DIR = SRC_DIR.parent
-sys.path.insert(0, str(SRC_DIR))
+try:
+    from .data_loader import load_data
+    from .feature_engineering import create_derived_features
+    from .preprocessing import DataPreprocessor
+except ImportError:
+    from data_loader import load_data
+    from feature_engineering import create_derived_features
+    from preprocessing import DataPreprocessor
 
-from data_loader import load_data
-from feature_engineering import create_derived_features
-from preprocessing import DataPreprocessor
+SRC_DIR = Path(__file__).resolve().parent
+ROOT_DIR = SRC_DIR.parent
 
 NUMERICAL_COLS = [
     "age",
